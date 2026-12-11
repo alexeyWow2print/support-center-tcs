@@ -193,6 +193,10 @@ title: Яндекс.Метрика
 
 
 
+![](./yandeks.metrika.webp){width=965px height=742px}
+
+
+
 :::tip
 
 Более подробно о работе с отчетами по целям читайте в [официальной справке Яндекс.Метрики](https://yandex.ru/support/metrica/reports/goals.html?lang=ru).
